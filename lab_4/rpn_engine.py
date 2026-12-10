@@ -2,7 +2,7 @@ from tokenizer import OPERATORS, tokenize
 
 
 def infix_to_rpn(expression: str) -> list:
-    """Stage 1: convert an infix expression string into a RPN token list."""
+    """Stage 1: convert an expression string into a RPN token list."""
     # Tokenize the raw string first so numbers, parentheses, and unary minus are already normalized.
     tokens = tokenize(expression)
     # Output queue that will hold tokens in RPN order.
@@ -59,7 +59,7 @@ def infix_to_rpn(expression: str) -> list:
 
 
 def evaluate_rpn(rpn_tokens: list) -> int | float:
-    """Stage 2: evaluate a token list already ordered in Reverse Polish Notation."""
+    """Stage 2: evaluate a token list already ordered in RPN."""
     # Evaluation stack holding operands (numbers) waiting for their operator.
     stack = []
 

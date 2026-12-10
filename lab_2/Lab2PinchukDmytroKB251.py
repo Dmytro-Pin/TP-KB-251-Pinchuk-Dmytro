@@ -107,8 +107,7 @@ def updateElement(student_list):
 def main():
     """Run the interactive CLI menu and persist changes to CSV on exit."""
     # Default to students.csv next to this script when no CLI argument is provided
-    default_csv = Path(__file__).resolve().parent / "students.csv"
-    file_path = Path(argv[1]) if len(argv) >= 2 else default_csv
+    file_path = Path(__file__).resolve().parent / "students.csv"
 
     students = load_students_from_csv(file_path)
     sort_students(students)
